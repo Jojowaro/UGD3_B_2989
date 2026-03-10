@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Arial", sans-serif;
+  background:
+    linear-gradient(rgba(63, 67, 72, 0.7)),
+    url("download.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #083951;
+}
+
+.card {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  width: 300px;
+  min-height: 300px;
+  text-align: left;
+  background: linear-gradient(rgba(255, 255, 255, 0.8));
+  display: flex;
+  flex-direction: column;
+}
+
+h2 {
+  text-align: center;
+  font-family: "Georgia", serif;
+  font-size: 34px;
+  margin-bottom: 20px;
+  margin-top: 5px;
+}
+
+.card p {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 12px;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #083951;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background 0.3s;
+  margin-top: auto;
+}
+
+.btn:hover {
+  background-color: #247289;
+}
+
+#error-msg {
+  margin-bottom: -10px;
+  font-size: 11px;
+  color: red;
+  display: none;
+}
